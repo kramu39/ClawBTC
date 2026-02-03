@@ -1,0 +1,10 @@
+[project]
+name = "clawbtc-project"
+description = "ClawBTC: A simple fungible token inspired by Clawbot (claw agent theme) on Stacks"
+authors = ["Ramu"]
+telemetry = false
+cache_dir = "./.cache"
+requirements = []  # Add any external trait dependencies here later if needed (e.g. sip-010-trait)
+
+[contracts.claw-btc]
+path = "contracts/claw-btc.clar"

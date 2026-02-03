@@ -1,0 +1,18 @@
+---
+id: 0
+name: Mainnet deployment
+network: mainnet
+stacks-node: "https://api.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoin.blockstack.com:8332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: claw-btc
+            expected-sender: SP2DJR1FG946CBH5TPZB2J634EBSB5PRW2K59WKEV
+            cost: 16860
+            path: contracts/claw-btc.clar
+            anchor-block-only: true
+            clarity-version: 1
+      epoch: "2.05"
